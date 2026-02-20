@@ -1,0 +1,6 @@
+image: diff_drive_map.pgm   # the actual map image file
+resolution: 0.05            # meters per pixel
+origin: [0.0, 0.0, 0.0]     # bottom-left of map in world coordinates
+negate: 0                    # 0 = occupied=black, free=white
+occupied_thresh: 0.65        # threshold for occupied cells
+free_thresh: 0.196           # threshold for free cells
